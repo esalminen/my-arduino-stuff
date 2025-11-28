@@ -15,7 +15,7 @@ const int sensorPins[SENSOR_COUNT] = {A0, A1, A2};
 // --- KALIBROINTI (TÄRKEÄ) ---
 // Syötä tähän korjausarvot asteina (°C).
 // Esim: {0.0, -0.5, 1.2} vähentää kakkosesta 0.5 astetta ja lisää kolmoseen 1.2.
-float calibrationOffsets[SENSOR_COUNT] = {-2.26, -2.125, -2.2}; 
+float calibrationOffsets[SENSOR_COUNT] = {-2.44, -2.265, -2.35}; 
 
 // Suodatus (Pienempi = tasaisempi)
 const float FILTER_FREQ_HZ = 0.2; 
