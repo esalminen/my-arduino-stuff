@@ -1,0 +1,17 @@
+# Arduino Compiled files
+*.elf
+*.hex
+*.bin
+*.lock
+*.map
+
+# Arduino IDE specific
+build/
+local/
+debug/
+
+# MacOS specific (if you use a Mac)
+.DS_Store
+
+# VS Code (if you use it later)
+.vscode/
